@@ -1,0 +1,7 @@
+# Private working notes: they draw on confidential performance reviews and
+# interview answers. Keep them on this machine; never push them to a public repo.
+PRODUCT.md
+.impeccable/
+
+# macOS
+.DS_Store

@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ihyth Ananthapalli · AI governance</title>
+  <meta name="description" content="Ihyth Ananthapalli, cybersecurity engineer in Bengaluru. AI governance, third-party risk and the tools that keep the final call with people.">
+  <meta property="og:title" content="Ihyth Ananthapalli · AI governance">
+  <meta property="og:description" content="AI can do the reading. People own the risk.">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#EEF1F2">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-semi-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#practice">Skip to the work</a>
+
+<div class="frame" aria-hidden="true">
+  <div class="zones zones-top"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+  <div class="zones zones-side"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+</div>
+
+<!-- Sheet 1 -->
+<header class="hero sheet" id="view" data-sheet="1" data-title="Point of view">
+  <div class="hero-top">
+    <a class="wordmark" href="#view">Ihyth Ananthapalli</a>
+    <nav class="index" aria-label="Sheets">
+      <a href="#view" aria-current="true">Point of view</a>
+      <a href="#practice">Practice</a>
+      <a href="#tools">Tools</a>
+      <a href="#research">Research</a>
+      <a href="#record">Record</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <div class="hero-body">
+    <figure class="hero-flow" aria-hidden="true">
+      <svg class="flow-tall" viewBox="0 0 260 560" fill="none">
+        <rect pathLength="1" style="--d: 0ms" class="entity draw" x="40" y="20" width="170" height="64"/>
+        <text class="t-node lab" style="--d: 0ms" x="125" y="60" text-anchor="middle">Vendor</text>
+        <path pathLength="1" style="--d: 130ms" class="wire draw" d="M125 84 V178" marker-end="url(#arr)"/>
+        <text class="t-flow lab" style="--d: 130ms" x="136" y="136">SOC 2, pen test,</text>
+        <text class="t-flow lab" style="--d: 130ms" x="136" y="156">AI use</text>
+        <circle pathLength="1" style="--d: 260ms" class="proc draw" cx="125" cy="262" r="78"/>
+        <text class="t-pid lab" style="--d: 260ms" x="125" y="252" text-anchor="middle">1.0</text>
+        <text class="t-node lab" style="--d: 260ms" x="125" y="280" text-anchor="middle">AI drafts</text>
+        <path pathLength="1" style="--d: 390ms" class="wire draw" id="hero-out" d="M203 262 H258" marker-end="url(#arr)"/>
+        <path pathLength="1" style="--d: 520ms" class="wire draw" d="M125 432 V346" marker-end="url(#arr)"/>
+        <path pathLength="1" style="--d: 650ms" class="store draw" d="M20 432 H250 M20 494 H250 M64 432 V494"/>
+        <text class="t-pid lab" style="--d: 650ms" x="42" y="471" text-anchor="middle">D1</text>
+        <text class="t-node lab" style="--d: 650ms" x="76" y="471">100+ vendor reviews</text>
+        <circle class="packet" r="6" cx="0" cy="0"/>
+      </svg>
+      <svg class="flow-wide" viewBox="0 4 360 204" fill="none">
+        <rect pathLength="1" style="--d: 0ms" class="entity draw" x="2" y="34" width="92" height="44"/>
+        <text class="t-node lab" style="--d: 0ms" x="48" y="62" text-anchor="middle">Vendor</text>
+        <path pathLength="1" style="--d: 130ms" class="wire draw" d="M94 56 H156" marker-end="url(#arr)"/>
+        <circle pathLength="1" style="--d: 260ms" class="proc draw" cx="206" cy="56" r="48"/>
+        <text class="t-pid lab" style="--d: 260ms" x="206" y="50" text-anchor="middle">1.0</text>
+        <text class="t-node lab" style="--d: 260ms" x="206" y="72" text-anchor="middle">AI drafts</text>
+        <path pathLength="1" style="--d: 390ms" class="wire draw" id="hero-out-wide" d="M254 56 H300 V208" marker-end="url(#arr)"/>
+        <path pathLength="1" style="--d: 520ms" class="wire draw" d="M206 132 V108" marker-end="url(#arr)"/>
+        <path pathLength="1" style="--d: 650ms" class="store draw" d="M2 132 H232 M2 170 H232 M42 132 V170"/>
+        <text class="t-pid lab" style="--d: 650ms" x="22" y="157" text-anchor="middle">D1</text>
+        <text class="t-node lab" style="--d: 650ms" x="54" y="157">100+ vendor reviews</text>
+        <circle class="packet" r="5" cx="0" cy="0"/>
+      </svg>
+      <figcaption class="sr-only">A vendor's documents go to an AI that drafts the review. The flow stops at a red trust boundary, where a person decides.</figcaption>
+    </figure>
+
+    <div class="trust hero-trust" data-label="Trust boundary · a person decides">
+      <h1><span class="h-line">AI can do the reading.</span> <span class="h-line">People own the risk.</span></h1>
+      <p class="lede">I’m Ihyth Ananthapalli, a cybersecurity engineer at FICO in Bengaluru. I review vendors and AI systems, write the rules for where AI may act, and build tools that keep the final call with people.</p>
+      <p class="redline hero-note" aria-hidden="true"><span>my rule for every AI tool I build</span></p>
+    </div>
+
+    <div class="titleblock hero-block">
+      <div class="tb-cell tb-wide"><span class="tb-label">Name</span><span class="tb-value">Ihyth Ananthapalli</span></div>
+      <div class="tb-cell"><span class="tb-label">Sheet</span><span class="tb-value">1 of 6</span></div>
+      <div class="tb-cell tb-wide"><span class="tb-label">Discipline</span><span class="tb-value">AI governance, third-party risk</span></div>
+      <div class="tb-cell"><span class="tb-label">Location</span><span class="tb-value">Bengaluru</span></div>
+      <div class="tb-cell tb-full tb-actions">
+        <a class="btn btn-ink" href="mailto:ananthapalli.ihyth@gmail.com">Email me</a>
+        <a class="btn" href="assets/Ihyth-Ananthapalli-Resume.pdf" download>Resume (PDF)</a>
+        <a class="btn btn-quiet" href="https://www.linkedin.com/in/ihyth-ananthapalli/" rel="me noopener" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="sheets">
+  <div class="spine" aria-hidden="true">
+    <svg class="spine-svg" fill="none"><path class="spine-base"/><path class="spine-ink"/></svg>
+    <span class="spine-packet"></span>
+  </div>
+
+  <!-- Sheet 2 -->
+  <section class="sheet" id="practice" data-sheet="2" data-title="Practice" aria-labelledby="practice-h">
+    <div class="rail" aria-hidden="true"><span class="node">2.0</span></div>
+    <div class="sheet-body">
+      <h2 id="practice-h">Governance, one vendor at a time</h2>
+      <p class="intro">At FICO I assess third-party risk: whether a vendor, or the AI inside it, is safe enough to use, and on what terms.</p>
+
+      <div class="dfd practice-dfd" data-wires="vendor>review:documents; sops>review; review>score:findings; score>decide:risk score; decide>report">
+        <svg class="wires" aria-hidden="true"></svg>
+        <div class="entity-box" id="vendor" style="--area: vendor"><span>Vendor</span></div>
+        <div class="store-box" style="--area: sops">
+          <div class="store-head" id="sops"><span class="pid">D2</span><span class="pname">15+ SOPs I wrote</span></div>
+        </div>
+        <article class="process" style="--area: review">
+          <div class="bubble" id="review"><span class="pid">2.1</span><span class="pname">Review</span></div>
+          <p>Technical security assessments of 100+ enterprise vendors across Tier 1 to 3: security architecture, identity, encryption, compliance posture, AI usage and third-party risk.</p>
+        </article>
+        <article class="process" style="--area: score">
+          <div class="bubble" id="score"><span class="pid">2.2</span><span class="pname">Score</span></div>
+          <p>I led centralised enterprise risk scoring in ServiceNow, from the first workshops to the production rollout.</p>
+        </article>
+        <div class="trust practice-trust" style="--area: decide" data-label="A person decides">
+          <article class="process">
+            <div class="bubble bubble-red" id="decide"><span class="pid">2.3</span><span class="pname">Decide</span></div>
+            <p>I chair the High and Critical Risk Exception Review Committee meetings with senior stakeholders.</p>
+          </article>
+        </div>
+        <article class="process" style="--area: report">
+          <div class="bubble" id="report"><span class="pid">2.4</span><span class="pname">Report</span></div>
+          <p>ServiceNow governance dashboards give executives one view of policy exceptions, SLAs and enterprise risk.</p>
+        </article>
+        <aside class="key" style="--area: key" aria-label="How to read these drawings">
+          <span class="key-title">Key</span>
+          <span class="key-item"><svg viewBox="0 0 34 20" aria-hidden="true"><rect x="1" y="2" width="32" height="16"/></svg>Outside party</span>
+          <span class="key-item"><svg viewBox="0 0 34 20" aria-hidden="true"><circle cx="13" cy="10" r="8.5"/></svg>Process</span>
+          <span class="key-item"><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M1 3 H33 M1 17 H33"/></svg>Stored data</span>
+          <span class="key-item"><svg viewBox="0 0 34 20" aria-hidden="true"><path class="key-red" d="M1 10 H33"/></svg>Trust boundary</span>
+        </aside>
+      </div>
+
+      <div class="note-line">
+        <p>D2, the 15+ SOPs, are governance procedures I wrote that were adopted across the organisation: vendor onboarding, fourth-party risk, breach response, offboarding, and reviews of SOC 2, PCI DSS, ISO 27001 and penetration test reports.</p>
+        <p>Also on this sheet: PCI Targeted Risk Assessments; Cybersecurity, Technology, BCDR and Physical Security assessments; and PCI DSS, ISO 27001, SOC 2 Type II and ISO 42001 work with Compliance, Legal, Engineering and Governance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sheet 3 -->
+  <section class="sheet" id="tools" data-sheet="3" data-title="Tools" aria-labelledby="tools-h">
+    <div class="rail" aria-hidden="true"><span class="node">3.0</span></div>
+    <div class="sheet-body">
+      <h2 id="tools-h">Tools that stop at the line</h2>
+      <p class="intro">I build AI and automation for our risk team. The tools read, sort and draft. The risk decision stays with an accountable reviewer.</p>
+
+      <div class="vria" id="vria">
+        <div class="vria-head">
+          <h3>VRIA, the Vendor Risk Intelligence Agent</h3>
+          <p>Built with Claude Code. It reads a vendor’s security documents and draws the data flow diagram with its trust boundaries, so the reviewer starts from a picture, not a pile of PDFs.</p>
+        </div>
+
+        <div class="vria-sheet">
+          <div class="vria-bar">
+            <p class="vria-example"><strong>Try it on a made-up vendor.</strong> Lumen Notes, the vendor and its findings are invented. VRIA’s real reviews stay inside FICO.</p>
+            <ol class="vria-steps" aria-label="Review steps">
+              <li data-step="1">Read</li>
+              <li data-step="2">Draw</li>
+              <li data-step="3">Flag</li>
+              <li data-step="4">Decide</li>
+            </ol>
+          </div>
+
+          <div class="vria-grid">
+            <div class="vria-col vria-docs">
+              <h4>Documents in</h4>
+              <ul>
+                <li>SOC 2 Type II report</li>
+                <li>Penetration test summary</li>
+                <li>AI and data use policy</li>
+                <li>Sub-processor list</li>
+              </ul>
+              <p class="vria-vendor">Lumen Notes: an AI service that records and summarises meetings.</p>
+            </div>
+
+            <figure class="vria-col vria-diagram">
+              <svg class="svg-wide" viewBox="0 0 640 430" fill="none" role="img" aria-labelledby="vria-diagram-title">
+                <title id="vria-diagram-title">Data flow for Lumen Notes: employees send recordings to the Lumen Notes app, which stores recordings and transcripts and sends transcripts to an outside LLM provider. Three trust boundaries: our company, the Lumen Notes cloud, and the LLM provider as a fourth party.</title>
+                <g class="v-b1"><path class="tb-line" d="M14 92 C 12 60, 50 46, 120 48 C 164 50, 174 70, 172 150 C 170 236, 168 300, 124 302 C 60 304, 16 296, 14 240 Z"/><text class="t-tb" x="34" y="330">Our company</text></g>
+                <g class="v-b2"><path class="tb-line" d="M262 40 C 310 26, 560 26, 600 44 C 622 56, 618 120, 616 150 C 612 186, 560 196, 430 196 C 330 196, 274 196, 262 170 C 252 140, 252 56, 262 40 Z"/><text class="t-tb" x="420" y="20">Lumen Notes cloud</text></g>
+                <g class="v-b3"><path class="tb-line" d="M318 262 C 360 250, 560 248, 598 262 C 626 274, 622 380, 596 396 C 560 414, 360 414, 324 398 C 296 384, 292 276, 318 262 Z"/><text class="t-tb" x="420" y="426">Fourth party</text></g>
+                <g class="v-n1"><rect pathLength="1" class="v-entity" x="32" y="140" width="118" height="60"/><text class="t-vnode" x="91" y="176" text-anchor="middle">Employees</text></g>
+                <path pathLength="1" class="v-w1 v-wire" d="M150 170 H 300" marker-end="url(#arr)"/>
+                <text class="v-l1 t-vflow" x="180" y="160">recordings</text>
+                <g class="v-n2"><circle pathLength="1" class="v-proc" cx="356" cy="118" r="56"/><text class="t-vpid" x="356" y="110" text-anchor="middle">3.1</text><text class="t-vnode" x="356" y="134" text-anchor="middle">Lumen app</text></g>
+                <path pathLength="1" class="v-w2 v-wire" d="M412 118 H 470" marker-end="url(#arr)"/>
+                <g class="v-n3"><path pathLength="1" class="v-store" d="M474 90 H 600 M474 146 H 600 M504 90 V146"/><text class="t-vpid" x="489" y="124" text-anchor="middle">D3</text><text class="t-vnode" x="512" y="114">Recordings,</text><text class="t-vnode" x="512" y="136">transcripts</text></g>
+                <path pathLength="1" class="v-w3 v-wire" d="M356 174 V 300" marker-end="url(#arr)"/>
+                <text class="v-l3 t-vflow" x="366" y="244">transcripts</text>
+                <g class="v-n4"><rect pathLength="1" class="v-entity" x="356" y="304" width="200" height="60"/><text class="t-vnode" x="456" y="340" text-anchor="middle">LLM provider</text></g>
+                <g class="v-flag v-f1"><circle cx="300" cy="246" r="15"/><text x="300" y="252" text-anchor="middle">1</text></g>
+                <g class="v-flag v-f2"><circle cx="604" cy="70" r="15"/><text x="604" y="76" text-anchor="middle">2</text></g>
+                <g class="v-flag v-f3"><circle cx="604" cy="300" r="15"/><text x="604" y="306" text-anchor="middle">3</text></g>
+              </svg>
+              <svg class="svg-tall" viewBox="0 0 350 530" fill="none" role="img" aria-labelledby="vria-diagram-title-tall">
+                <title id="vria-diagram-title-tall">Data flow for Lumen Notes: employees send recordings to the Lumen Notes app, which stores recordings and transcripts and sends transcripts to an outside LLM provider. Three trust boundaries: our company, the Lumen Notes cloud, and the LLM provider as a fourth party.</title>
+                <g class="v-b1"><path class="tb-line" d="M30 40 C 60 24, 180 22, 206 34 C 220 44, 218 110, 206 124 C 190 138, 50 138, 28 126 C 12 114, 14 52, 30 40 Z"/><text class="t-tb" x="228" y="86">Our company</text></g>
+                <g class="v-b2"><path class="tb-line" d="M30 182 C 90 166, 300 166, 334 180 C 348 192, 346 306, 334 318 C 300 334, 70 336, 30 322 C 10 312, 12 194, 30 182 Z"/><text class="t-tb" x="168" y="356">Lumen Notes cloud</text></g>
+                <g class="v-b3"><path class="tb-line" d="M36 396 C 90 382, 260 382, 292 394 C 306 404, 306 482, 292 492 C 250 506, 80 506, 38 494 C 20 484, 20 408, 36 396 Z"/><text class="t-tb" x="36" y="524">Fourth party</text></g>
+                <g class="v-n1"><rect pathLength="1" class="v-entity" x="40" y="52" width="140" height="56"/><text class="t-vnode" x="110" y="87" text-anchor="middle">Employees</text></g>
+                <path pathLength="1" class="v-w1 v-wire" d="M110 108 V 200" marker-end="url(#arr)"/>
+                <text class="v-l1 t-vflow" x="120" y="158">recordings</text>
+                <g class="v-n2"><circle pathLength="1" class="v-proc" cx="110" cy="250" r="50"/><text class="t-vpid" x="110" y="243" text-anchor="middle">3.1</text><text class="t-vnode" x="110" y="266" text-anchor="middle">Lumen app</text></g>
+                <path pathLength="1" class="v-w2 v-wire" d="M160 250 H 190" marker-end="url(#arr)"/>
+                <g class="v-n3"><path pathLength="1" class="v-store" d="M192 222 H 336 M192 278 H 336 M222 222 V278"/><text class="t-vpid" x="207" y="256" text-anchor="middle">D3</text><text class="t-vnode" x="230" y="246">Recordings,</text><text class="t-vnode" x="230" y="268">transcripts</text></g>
+                <path pathLength="1" class="v-w3 v-wire" d="M110 300 V 408" marker-end="url(#arr)"/>
+                <text class="v-l3 t-vflow" x="120" y="384">transcripts</text>
+                <g class="v-n4"><rect pathLength="1" class="v-entity" x="40" y="408" width="180" height="58"/><text class="t-vnode" x="130" y="443" text-anchor="middle">LLM provider</text></g>
+                <g class="v-flag v-f1"><circle cx="82" cy="356" r="15"/><text x="82" y="362" text-anchor="middle">1</text></g>
+                <g class="v-flag v-f2"><circle cx="326" cy="196" r="15"/><text x="326" y="202" text-anchor="middle">2</text></g>
+                <g class="v-flag v-f3"><circle cx="294" cy="400" r="15"/><text x="294" y="406" text-anchor="middle">3</text></g>
+              </svg>
+            </figure>
+
+            <div class="vria-col vria-findings">
+              <h4>Flagged for the reviewer</h4>
+              <ol>
+                <li data-flag="1">Transcripts go to an outside LLM provider, a fourth party nobody has reviewed yet.</li>
+                <li data-flag="2">The AI policy doesn’t say customer data will never be used for training.</li>
+                <li data-flag="3">The SOC 2 report covers Lumen Notes, not its LLM provider.</li>
+              </ol>
+              <p class="vria-draft">VRIA’s draft rating: <strong>medium</strong>. It does not decide.</p>
+            </div>
+          </div>
+
+          <div class="vria-decide trust" data-label="A person decides">
+            <div class="vria-wait">
+              <p class="vria-prompt"><span class="redline-inline">waiting for a reviewer:</span> you</p>
+              <div class="vria-actions">
+                <button class="btn btn-ink" type="button" data-decision="approve">Approve with conditions</button>
+                <button class="btn" type="button" data-decision="return">Send back with questions</button>
+              </div>
+            </div>
+            <div class="vria-outcome" data-outcome="approve" hidden>
+              <p class="stamp">Approved with conditions</p>
+              <ul>
+                <li>No training on our data, written into the contract.</li>
+                <li>Review the LLM provider as a fourth party before go-live.</li>
+                <li>Delete recordings after 30 days.</li>
+              </ul>
+              <p class="vria-by">Decided by you, not by VRIA.</p>
+            </div>
+            <div class="vria-outcome" data-outcome="return" hidden>
+              <p class="stamp">Sent back to the vendor</p>
+              <ul>
+                <li>Which LLM provider do you use, and where does it run?</li>
+                <li>Is any customer data used to train models?</li>
+                <li>Can we see the LLM provider’s SOC 2 report?</li>
+              </ul>
+              <p class="vria-by">Decided by you, not by VRIA.</p>
+            </div>
+            <button class="btn btn-quiet vria-replay" type="button" hidden>Run it again</button>
+          </div>
+        </div>
+
+        <blockquote class="checked">
+          <p>“…demonstrated strong innovation by developing VRIA, an AI-powered tool designed to automate the end-to-end Vendor Security Assessment process.”</p>
+          <footer>Manager, 2026 review</footer>
+        </blockquote>
+      </div>
+
+      <table class="parts">
+        <caption>Parts list: other tools I’ve built</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Part</th><th scope="col">What it does</th><th scope="col">Built with</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><th scope="row">Team Operations Tracker</th><td>One view of the risk team’s projects, tasks and owners.</td><td>Power Apps, Dataverse</td></tr>
+          <tr><td>2</td><th scope="row">GRC Monthly Intelligence Brief</th><td>A monthly brief on PCI DSS, ISO 27001, NIST CSF, NIST AI RMF and third-party risk news, announced to the team in Microsoft Teams.</td><td>Confluence, Power Automate</td></tr>
+          <tr><td>3</td><th scope="row">Annual risk report drafts</th><td>AI workflows that draft annual risk reports from ServiceNow data.</td><td>Claude, ServiceNow</td></tr>
+          <tr><td>4</td><th scope="row">AI Governance Knowledge Assistant</th><td>Prompt libraries and knowledge bases that speed up security questionnaires, audit preparation and policy questions.</td><td>Claude, ChatGPT</td></tr>
+          <tr><td>5</td><th scope="row">Governance dashboards</th><td>Executive visibility of policy exceptions, SLAs and enterprise risk.</td><td>ServiceNow</td></tr>
+          <tr><td>6</td><th scope="row">Workflow automations</th><td>Take repetitive governance chores off the team’s plate.</td><td>Power Automate</td></tr>
+        </tbody>
+      </table>
+
+      <blockquote class="checked">
+        <p>“Ihyth has been at the forefront of driving AI-led innovation within the team.”</p>
+        <footer>Manager, 2026 review</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Sheet 4 -->
+  <section class="sheet" id="research" data-sheet="4" data-title="Research" aria-labelledby="research-h">
+    <div class="rail" aria-hidden="true"><span class="node">4.0</span></div>
+    <div class="sheet-body">
+      <h2 id="research-h">Next: governing AI agents</h2>
+      <p class="intro">Agents don’t just answer questions. They call tools, use credentials and take actions. My research asks which controls an enterprise needs before it lets them, and how those controls line up with ISO 42001.</p>
+
+      <div class="agent">
+        <figure class="agent-diagram">
+          <svg class="svg-wide" viewBox="0 0 640 520" fill="none" role="img" aria-labelledby="agent-title">
+            <title id="agent-title">An enterprise AI agent: a person gives it a task, the agent keeps an action log, and it calls a model and tools through MCP servers outside the company. Numbered callouts mark five control points: supply chain, identity, runtime governance, human oversight and monitoring.</title>
+            <path class="tb-line a-draw" d="M26 120 C 24 84, 64 70, 180 70 C 300 70, 352 76, 354 140 C 356 260, 356 420, 330 456 C 300 492, 70 494, 40 460 C 18 430, 28 200, 26 120 Z"/>
+            <text class="t-tb" x="40" y="508">Our company</text>
+            <path class="tb-line a-draw" d="M410 40 C 470 28, 600 30, 618 52 C 636 80, 630 440, 612 468 C 590 494, 450 494, 420 470 C 396 446, 392 72, 410 40 Z"/>
+            <text class="t-tb" x="440" y="22">Outside providers</text>
+            <rect pathLength="1" class="v-entity a-draw" x="66" y="108" width="132" height="58"/>
+            <text class="t-vnode" x="132" y="143" text-anchor="middle">Person</text>
+            <path pathLength="1" class="v-wire a-draw" d="M132 166 V 236" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="142" y="206">task, approvals</text>
+            <circle pathLength="1" class="v-proc a-draw" cx="190" cy="300" r="62"/>
+            <text class="t-vpid" x="190" y="292" text-anchor="middle">4.1</text>
+            <text class="t-vnode" x="190" y="318" text-anchor="middle">AI agent</text>
+            <path pathLength="1" class="v-wire a-draw" d="M252 280 H 440" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="270" y="268">prompts</text>
+            <rect pathLength="1" class="v-entity a-draw" x="444" y="250" width="140" height="58"/>
+            <text class="t-vnode" x="514" y="285" text-anchor="middle">Model</text>
+            <path pathLength="1" class="v-wire a-draw" d="M244 334 C 320 380, 380 390, 440 390" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="232" y="394">tool calls (MCP)</text>
+            <rect pathLength="1" class="v-entity a-draw" x="444" y="362" width="140" height="58"/>
+            <text class="t-vnode" x="514" y="397" text-anchor="middle">Tools, data</text>
+            <path pathLength="1" class="v-wire a-draw" d="M150 350 V 400" marker-end="url(#arr)"/>
+            <path pathLength="1" class="v-store a-draw" d="M60 404 H 300 M60 452 H 300 M96 404 V452"/>
+            <text class="t-vpid" x="78" y="434" text-anchor="middle">D4</text>
+            <text class="t-vnode" x="108" y="434">Action log</text>
+            <g class="balloon" data-balloon="1"><path d="M584 120 L 548 250"/><circle cx="584" cy="104" r="17"/><text x="584" y="111" text-anchor="middle">1</text></g>
+            <g class="balloon" data-balloon="2"><path d="M330 330 L 352 380"/><circle cx="318" cy="316" r="17"/><text x="318" y="323" text-anchor="middle">2</text></g>
+            <g class="balloon" data-balloon="3"><path d="M246 232 L 220 246"/><circle cx="262" cy="220" r="17"/><text x="262" y="227" text-anchor="middle">3</text></g>
+            <g class="balloon" data-balloon="4"><path d="M64 214 L 120 206"/><circle cx="48" cy="216" r="17"/><text x="48" y="223" text-anchor="middle">4</text></g>
+            <g class="balloon" data-balloon="5"><path d="M318 446 L 300 432"/><circle cx="332" cy="458" r="17"/><text x="332" y="465" text-anchor="middle">5</text></g>
+          </svg>
+          <svg class="svg-tall" viewBox="0 0 350 596" fill="none" role="img" aria-labelledby="agent-title-tall">
+            <title id="agent-title-tall">An enterprise AI agent: a person gives it a task, the agent keeps an action log, and it calls a model and tools through MCP servers outside the company. Numbered callouts mark five control points: supply chain, identity, runtime governance, human oversight and monitoring.</title>
+            <path class="tb-line a-draw" d="M30 36 C 100 22, 280 22, 324 34 C 340 46, 338 400, 324 414 C 280 428, 70 428, 28 414 C 12 402, 14 50, 30 36 Z"/>
+            <text class="t-tb" x="36" y="16">Our company</text>
+            <path class="tb-line a-draw" d="M30 456 C 100 442, 280 442, 324 454 C 340 466, 338 540, 324 552 C 280 566, 70 566, 28 552 C 12 540, 14 470, 30 456 Z"/>
+            <text class="t-tb" x="36" y="588">Outside providers</text>
+            <rect pathLength="1" class="v-entity a-draw" x="40" y="46" width="120" height="54"/>
+            <text class="t-vnode" x="100" y="80" text-anchor="middle">Person</text>
+            <path pathLength="1" class="v-wire a-draw" d="M100 100 V 182" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="110" y="146">task, approvals</text>
+            <circle pathLength="1" class="v-proc a-draw" cx="100" cy="236" r="54"/>
+            <text class="t-vpid" x="100" y="229" text-anchor="middle">4.1</text>
+            <text class="t-vnode" x="100" y="253" text-anchor="middle">AI agent</text>
+            <path pathLength="1" class="v-wire a-draw" d="M154 236 H 188" marker-end="url(#arr)"/>
+            <path pathLength="1" class="v-store a-draw" d="M190 212 H 334 M190 260 H 334 M222 212 V260"/>
+            <text class="t-vpid" x="206" y="242" text-anchor="middle">D4</text>
+            <text class="t-vnode" x="232" y="242">Action log</text>
+            <path pathLength="1" class="v-wire a-draw" d="M100 290 V 470" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="90" y="400" text-anchor="end">prompts</text>
+            <path pathLength="1" class="v-wire a-draw" d="M138 274 C 170 320, 250 330, 256 470" marker-end="url(#arr)"/>
+            <text class="t-vflow" x="222" y="330">tool calls (MCP)</text>
+            <rect pathLength="1" class="v-entity a-draw" x="30" y="474" width="140" height="54"/>
+            <text class="t-vnode" x="100" y="507" text-anchor="middle">Model</text>
+            <rect pathLength="1" class="v-entity a-draw" x="192" y="474" width="136" height="54"/>
+            <text class="t-vnode" x="260" y="507" text-anchor="middle">Tools, data</text>
+            <g class="balloon" data-balloon="1"><path d="M314 460 L 300 474"/><circle cx="322" cy="446" r="16"/><text x="322" y="452" text-anchor="middle">1</text></g>
+            <g class="balloon" data-balloon="2"><path d="M286 394 L 246 388"/><circle cx="302" cy="398" r="16"/><text x="302" y="404" text-anchor="middle">2</text></g>
+            <g class="balloon" data-balloon="3"><path d="M164 192 L 146 206"/><circle cx="176" cy="180" r="16"/><text x="176" y="186" text-anchor="middle">3</text></g>
+            <g class="balloon" data-balloon="4"><path d="M56 144 L 96 140"/><circle cx="40" cy="146" r="16"/><text x="40" y="152" text-anchor="middle">4</text></g>
+            <g class="balloon" data-balloon="5"><path d="M296 200 L 290 212"/><circle cx="304" cy="184" r="16"/><text x="304" y="190" text-anchor="middle">5</text></g>
+          </svg>
+        </figure>
+        <ol class="balloon-notes">
+          <li data-balloon="1"><strong>Supply chain.</strong> Where the model, its tools and its MCP servers come from, and who checked them.</li>
+          <li data-balloon="2"><strong>Identity.</strong> Whose authority the agent acts with, and how far that reaches.</li>
+          <li data-balloon="3"><strong>Runtime governance.</strong> What the agent may do while it runs, with guardrails against prompt injection.</li>
+          <li data-balloon="4"><strong>Human oversight.</strong> Which actions wait for a person to approve them.</li>
+          <li data-balloon="5"><strong>Continuous monitoring.</strong> A record of everything the agent did, watched as it happens.</li>
+        </ol>
+      </div>
+      <p class="note-line">Alongside the research: an M.Tech in Computing Systems and Infrastructure at BITS Pilani, 2025 to 2027.</p>
+    </div>
+  </section>
+
+  <!-- Sheet 5 -->
+  <section class="sheet" id="record" data-sheet="5" data-title="Record" aria-labelledby="record-h">
+    <div class="rail" aria-hidden="true"><span class="node">5.0</span></div>
+    <div class="sheet-body">
+      <h2 id="record-h">The record, checked</h2>
+
+      <div class="record-grid">
+        <div class="record-main">
+          <table class="revisions">
+            <caption>Revisions</caption>
+            <thead><tr><th scope="col">Rev</th><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><td>C</td><td>2025 to 2027</td><td>M.Tech, Computing Systems and Infrastructure, BITS Pilani. In progress.</td></tr>
+              <tr><td>B</td><td>2023</td><td>B.Tech, Computer Science and Engineering, Jain University. GPA 8.4.</td></tr>
+              <tr><td>A</td><td>Nov 2022</td><td>Joined FICO in Bengaluru. Now Cybersecurity Engineer II.</td></tr>
+            </tbody>
+          </table>
+          <p class="rating">Rated Outstanding in two consecutive review cycles.</p>
+
+          <h3 class="block-h">Qualifications</h3>
+          <ul class="quals">
+            <li class="q1">ISO 42001 AI Management Systems Lead Implementer</li>
+            <li class="q2">ISO 27001:2022 ISMS Lead Auditor</li>
+            <li class="q3">CCSK, Certificate of Cloud Security Knowledge</li>
+            <li class="q4">ISC2 Certified in Cybersecurity (CC)</li>
+          </ul>
+
+          <dl class="notes">
+            <div><dt>Standards I work with</dt><dd>ISO/IEC 42001, ISO/IEC 27001, PCI DSS, SOC 2, NIST CSF</dd></div>
+            <div><dt>Tools</dt><dd>ServiceNow, ProcessUnity, Power Automate, Power Apps, Power BI, Bitsight, Claude, ChatGPT</dd></div>
+          </dl>
+        </div>
+
+        <div class="record-checks">
+          <h3 class="block-h">Checked by</h3>
+          <blockquote class="checked">
+            <p>“His work in Policy Exception Management and Governance has been exceptional”</p>
+            <footer>Manager, 2024 review</footer>
+          </blockquote>
+          <blockquote class="checked">
+            <p>“…strong execution, attention to detail, and continuous improvement mindset…”</p>
+            <footer>Manager, 2025 review</footer>
+          </blockquote>
+          <blockquote class="checked">
+            <p>“His calm and composed demeanour, collaborative mindset, and continuous drive to learn, innovate, and take on new challenges are commendable.”</p>
+            <footer>Manager, 2026 review</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sheet 6 -->
+  <section class="sheet" id="contact" data-sheet="6" data-title="Contact" aria-labelledby="contact-h">
+    <div class="rail" aria-hidden="true"><span class="node node-end">6.0</span></div>
+    <div class="sheet-body">
+      <h2 id="contact-h">Let’s talk about governing AI</h2>
+      <p class="intro">I’m glad to compare notes on AI governance, vendor risk or agent security, and to hear about roles in those areas.</p>
+
+      <div class="titleblock contact-block">
+        <div class="tb-cell tb-full tb-email">
+          <span class="tb-label">Email</span>
+          <span class="tb-value"><a href="mailto:ananthapalli.ihyth@gmail.com">ananthapalli.ihyth<wbr>@gmail.com</a></span>
+          <button class="btn btn-quiet copy" type="button" data-copy="ananthapalli.ihyth@gmail.com" hidden>Copy</button>
+        </div>
+        <div class="tb-cell"><span class="tb-label">LinkedIn</span><span class="tb-value"><a href="https://www.linkedin.com/in/ihyth-ananthapalli/" rel="me noopener" target="_blank">ihyth-ananthapalli</a></span></div>
+        <div class="tb-cell"><span class="tb-label">Resume</span><span class="tb-value"><a href="assets/Ihyth-Ananthapalli-Resume.pdf" download>PDF, 2 pages</a></span></div>
+        <div class="tb-cell"><span class="tb-label">Drawn by</span><span class="tb-value">Ihyth Ananthapalli</span></div>
+        <div class="tb-cell"><span class="tb-label">Location</span><span class="tb-value">Bengaluru, India</span></div>
+        <div class="tb-cell"><span class="tb-label">Last updated</span><span class="tb-value"><time datetime="2026-12-23">23 December 2026</time></span></div>
+        <div class="tb-cell"><span class="tb-label">Sheet</span><span class="tb-value">6 of 6</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Drawn in data flow diagram notation: rectangles are outside parties, circles are processes, open boxes are stored data, and red dashed lines are trust boundaries. Press 1 to 6 to move between sheets.</p>
+</footer>
+
+<div class="strip at-hero">
+  <span class="strip-sheet" aria-hidden="true"><span class="strip-label">Sheet</span> <span class="strip-num">1</span> of 6<span class="strip-sep"> · </span><span class="strip-title">Point of view</span></span>
+  <a class="btn btn-ink strip-cta" href="mailto:ananthapalli.ihyth@gmail.com">Email me</a>
+</div>
+
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#14202B"/></marker>
+  </defs>
+</svg>
+</body>
+</html>
