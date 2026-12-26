@@ -181,6 +181,8 @@ html:not(.js) .trust { outline: 2px dashed var(--red); outline-offset: -2px; }
 .tb-cell { display: grid; gap: 2px; padding: 9px 14px 11px; border-right: 0.75px solid var(--ink); border-bottom: 0.75px solid var(--ink); min-width: 0; }
 .tb-cell:nth-child(2n) { border-right: 0; }
 .tb-full { grid-column: 1 / -1; border-right: 0; }
+.tb-list { display: contents; }
+address.tb-cell { font-style: normal; }
 .tb-label { font: 600 0.6875rem/1.2 var(--cond); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rule); }
 .tb-value { font: 600 1.25rem/1.2 var(--cond); overflow-wrap: anywhere; }
 .tb-actions { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px; border-bottom: 0; }
@@ -347,8 +349,8 @@ html:not(.js) .trust { outline: 2px dashed var(--red); outline-offset: -2px; }
 /* Manager quotes as checker's notes */
 .checked { margin-top: 48px; max-width: 62ch; }
 .checked p { font: 500 1.25rem/1.45 var(--sans); text-wrap: pretty; }
-.checked footer { display: flex; align-items: center; gap: 10px; margin-top: 12px; font: 600 0.8125rem/1 var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rule); }
-.checked footer::before { content: "Checked"; color: var(--red); border: 1.5px solid var(--red); padding: 4px 7px 3px; border-radius: 2px; transform: rotate(-3deg); }
+.checked figcaption { display: flex; align-items: center; gap: 10px; margin-top: 12px; font: 600 0.8125rem/1 var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rule); }
+.checked figcaption::before { content: "Checked"; color: var(--red); border: 1.5px solid var(--red); padding: 4px 7px 3px; border-radius: 2px; transform: rotate(-3deg); }
 
 /* Parts list */
 .parts { width: 100%; margin-top: 80px; border-collapse: collapse; background: var(--film); position: relative; z-index: 2; }

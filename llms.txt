@@ -1,0 +1,53 @@
+# Ihyth Ananthapalli
+
+> Portfolio of Ihyth Ananthapalli, Cybersecurity Engineer II at FICO in Bengaluru, India. Ihyth works on AI governance, third-party risk management (TPRM) and governance, risk and compliance (GRC). The site's position: AI can do the reading. People own the risk.
+
+The vendor "Lumen Notes" in the VRIA walk-through, and its findings, are invented for the demo.
+
+## Pages
+
+- [Point of view](https://ihyth.github.io/portfolio/#view): who Ihyth is, and why risk decisions stay with people
+- [Practice](https://ihyth.github.io/portfolio/#practice): vendor assessments, risk scoring, exception reviews and reporting
+- [Tools](https://ihyth.github.io/portfolio/#tools): VRIA and other AI and automation tools
+- [Research](https://ihyth.github.io/portfolio/#research): governance controls for AI agents
+- [Record](https://ihyth.github.io/portfolio/#record): education, certifications and manager feedback
+- [Contact](https://ihyth.github.io/portfolio/#contact): email, LinkedIn and resume
+- [Resume (PDF)](https://ihyth.github.io/portfolio/assets/Ihyth-Ananthapalli-Resume.pdf): two pages
+
+## Work
+
+- At FICO in Bengaluru since November 2022
+- Technical security assessments of 100+ enterprise vendors across Tier 1 to 3, including their use of AI
+- Wrote 15+ SOPs adopted across the organisation
+- Led centralised enterprise risk scoring in ServiceNow, from workshops to production rollout
+- Chairs the High and Critical Risk Exception Review Committee meetings
+- Rated Outstanding in two consecutive review cycles
+
+## Tools built
+
+- VRIA (Vendor Risk Intelligence Agent): built with Claude Code. Reads a vendor's security documents and draws a data flow diagram with trust boundaries. A reviewer makes the risk decision.
+- Team Operations Tracker: one view of the risk team's projects, tasks and owners (Power Apps, Dataverse)
+- GRC Monthly Intelligence Brief: a monthly brief on standards and third-party risk news (Confluence, Power Automate)
+- Annual risk report drafts: AI workflows that draft reports from ServiceNow data (Claude, ServiceNow)
+- AI Governance Knowledge Assistant: prompt libraries and knowledge bases for security questionnaires, audit preparation and policy questions (Claude, ChatGPT)
+
+## Research
+
+Which controls an enterprise needs before it lets AI agents act, and how they line up with ISO 42001: supply chain, identity, runtime governance, human oversight and continuous monitoring.
+
+## Certifications
+
+- ISO 42001 AI Management Systems Lead Implementer
+- ISO 27001:2022 ISMS Lead Auditor
+- CCSK, Certificate of Cloud Security Knowledge
+- ISC2 Certified in Cybersecurity (CC)
+
+## Education
+
+- M.Tech, Computing Systems and Infrastructure, BITS Pilani, 2025 to 2027 (in progress)
+- B.Tech, Computer Science and Engineering, Jain University, 2023
+
+## Contact
+
+- Email: ananthapalli.ihyth@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/ihyth-ananthapalli/)
