@@ -423,7 +423,15 @@ address.tb-cell { font-style: normal; }
 
 .colophon { padding: 40px calc(var(--edge) + var(--pad)) calc(var(--edge) + 96px); }
 @media (min-width: 901px) { .colophon { padding-left: calc(var(--edge) + var(--pad) - 24px + var(--rail)); } }
-.colophon p { max-width: 82ch; font-size: 0.875rem; color: var(--rule); border-top: 0.75px solid var(--ink); padding-top: 14px; }
+.colophon > p { max-width: 82ch; font-size: 0.875rem; color: var(--rule); border-top: 0.75px solid var(--ink); padding-top: 14px; }
+
+/* Ask AI about me: closes the page, above the notation line */
+.ask { max-width: 780px; margin-bottom: 72px; }
+.ask h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.1; letter-spacing: -0.005em; }
+.ask p { max-width: 60ch; margin-top: 12px; padding: 0; border: 0; font-size: 1rem; color: var(--ink-2); }
+.ask blockquote { max-width: 60ch; margin-top: 14px; font: 500 1.125rem/1.45 var(--sans); overflow-wrap: anywhere; }
+.ask-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; padding: 0; list-style: none; }
+.ask .ask-note { font-size: 0.875rem; color: var(--rule); }
 
 /* ---------- Title strip (current sheet + primary action) ---------- */
 /* Wide screens: a small corner block in the empty rail, under the spine, clear of the content */

@@ -223,6 +223,9 @@ Drafting-room buttons: lettered, outlined, square.
 ### Title Block
 The sheet's identity and the contact surface. A 1.5px ink-bordered grid (1.5fr 1fr; 1fr 1fr on the contact sheet), 0.75px internal rules, cells padded 9px 14px 11px, each a rule-grey uppercase label over a 1.25rem lettered value. The actions row holds Email me, Resume (PDF), LinkedIn.
 
+### Ask AI About Me
+Closes the page inside the footer, above the notation line. An h2 at h3 size, the question shown in full, then four outline buttons (ChatGPT, Claude, Perplexity, Gemini) in a wrapping row. Names only, no provider logos or colours. Links work without JavaScript; Gemini's also copies the question, because Gemini takes none from a link. Every new page's footer carries this block.
+
 ### Trust Boundary (signature)
 A red, dashed (12 8), wobbly rounded line drawn around its content by script, with an uppercase red label sitting on the bottom rule on a film patch. It draws on via a masked dash over 1100ms; when the hero packet arrives the stroke thickens to 3.25px for 420ms.
 

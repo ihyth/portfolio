@@ -357,14 +357,16 @@
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) {
         if (!e.isIntersecting) continue;
-        const n = e.target.dataset.sheet;
+        // The footer is part of the last sheet
+        const sheet = e.target.dataset.sheet ? e.target : sheets.at(-1);
+        const n = sheet.dataset.sheet;
         strip.classList.toggle('at-hero', n === '1');
         if (stripNum.textContent === n) continue;
-        stripNum.textContent = n; stripTitle.textContent = e.target.dataset.title;
+        stripNum.textContent = n; stripTitle.textContent = sheet.dataset.title;
         stripNum.classList.remove('is-rolling'); void stripNum.offsetWidth; stripNum.classList.add('is-rolling');
       }
     }, { rootMargin: '-45% 0px -50% 0px' });
-    sheets.forEach((s) => io.observe(s));
+    [...sheets, $('.colophon')].forEach((s) => io.observe(s));
   }
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented) return;
@@ -509,6 +511,20 @@
         copy.textContent = 'Copy failed'; status.textContent = 'Could not copy. Select the address instead.';
       }
       setTimeout(() => { copy.textContent = 'Copy'; status.textContent = ''; }, 2200);
+    });
+  }
+
+  /* ---------- Ask AI: Gemini takes no question from a link, so copy it on the way out ---------- */
+  const askGemini = $('[data-ask-copy]');
+  if (askGemini && navigator.clipboard && window.isSecureContext) {
+    const note = $('#ask-note'), askStatus = $('#ask-status');
+    note.textContent = 'Gemini opens with an empty box, so its button copies the question for you to paste.';
+    // The link still opens by itself; the copy starts before the new tab takes focus.
+    askGemini.addEventListener('click', () => {
+      navigator.clipboard.writeText($('#ask-prompt').textContent).then(
+        () => { askStatus.textContent = 'Question copied. Paste it into Gemini.'; },
+        () => { note.textContent = askStatus.textContent = 'The question could not be copied. Copy it from above and paste it into Gemini.'; },
+      );
     });
   }
 })();
